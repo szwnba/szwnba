@@ -20,7 +20,7 @@ Here are some ideas to get you started:
 ### 🚀 项目仓库
 
 <!-- projects:start -->
-> 🔄 由 GitHub Actions 每周自动更新 · 共 19 个公开原创项目 · 更新时间：2026-11-09
+> 🔄 由 GitHub Actions 每周自动更新 · 共 20 个公开原创项目 · 更新时间：2026-11-16
 
 | 项目 | 简介 |
 | :--- | :--- |
@@ -30,6 +30,7 @@ Here are some ideas to get you started:
 | [**mindnest**](https://github.com/szwnba/mindnest) | 心栖 MindNest — 专业人格心理测评平台 (Next.js 15 + TypeScript + Tailwind) |
 | [**we-article**](https://github.com/szwnba/we-article) | 公众号内容创作知识库 — Obsidian + AI Agent 的会生长知识库（Raw/Wiki/Schema 三层） |
 | [**hermes-hybrid-scraper**](https://github.com/szwnba/hermes-hybrid-scraper) | 混合策略网页采集 + 进化型知识库工具 - Crawl4AI + Playwright + Tavily |
+| [**teardown**](https://github.com/szwnba/teardown) | 机器 3D 拆解模拟器合集 — Cross-plane V8 四冲程发动机（交互模拟器 + 26s 配乐导览片） |
 | [**cyber-morning**](https://github.com/szwnba/cyber-morning) | 赛博早安 · 每天自动生成的个人晨报:NASA 每日宇宙图 + 天气 + HackerNews + 币价 + 一首诗 |
 | [**hermes-skills**](https://github.com/szwnba/hermes-skills) | Hermes Agent backup - hybrid-web-scraper + intelligence-agent-builder + Agent skill updates for data collection knowledge base |
 | [**space**](https://github.com/szwnba/space) | Johnson Photography · 个人摄影作品展示站 |
