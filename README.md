@@ -20,7 +20,7 @@ Here are some ideas to get you started:
 ### 🚀 项目仓库
 
 <!-- projects:start -->
-> 🔄 由 GitHub Actions 每周自动更新 · 共 20 个公开原创项目 · 更新时间：2026-11-23
+> 🔄 由 GitHub Actions 每周自动更新 · 共 20 个公开原创项目 · 更新时间：2026-11-30
 
 | 项目 | 简介 |
 | :--- | :--- |
@@ -37,10 +37,10 @@ Here are some ideas to get you started:
 | [**learn365**](https://github.com/szwnba/learn365) | 个人学习博客（静态站点）：归档 / 分类 / 标签 / 站内搜索 |
 | [**chinese-indie-makers**](https://github.com/szwnba/chinese-indie-makers) | 中国独立开发者 · 产品陈列馆 — 可视化浏览 1000-chinese-independent-developer-plus 的项目列表，支持搜索与分类筛选 |
 | [**coinlens**](https://github.com/szwnba/coinlens) | 币透 CoinLens · AI 加密货币研究台——四维(技术/资金/情绪/消息)结构化研报生成器 |
-| [**DoitClone**](https://github.com/szwnba/DoitClone) | 经典 GTD，本地优先. 基于经典 doit.im 交互与视觉的完整复刻 |
 | [**study**](https://github.com/szwnba/study) | 学习资料阅读 PWA：中英文材料 + 学习笔记 |
-| [**johnson-skills**](https://github.com/szwnba/johnson-skills) | 个人 AI 工具箱：收藏与自研的 Agent Skills / MCP 配方 / Prompt |
 | [**teardown**](https://github.com/szwnba/teardown) | 机器 3D 拆解模拟器合集 — Cross-plane V8 四冲程发动机（交互模拟器 + 26s 配乐导览片） |
+| [**DoitClone**](https://github.com/szwnba/DoitClone) | 经典 GTD，本地优先. 基于经典 doit.im 交互与视觉的完整复刻 |
+| [**johnson-skills**](https://github.com/szwnba/johnson-skills) | 个人 AI 工具箱：收藏与自研的 Agent Skills / MCP 配方 / Prompt |
 | [**ai-blog**](https://github.com/szwnba/ai-blog) | 全自动流水线生成的 AI 观察博客（由私有仓 wechat-article-pipeline 每日发布） |
 | [**szwnba.github.io**](https://github.com/szwnba/szwnba.github.io) | 个人项目介绍站 — 自动同步 GitHub 原创项目，Actions 每日更新，默认浅色/深色双主题 |
 | [**idea-radar**](https://github.com/szwnba/idea-radar) | 灵感雷达 Idea Radar — 自动扫描 10 个灵感频道的无人值守信号站，每 2 小时巡扫，Vercel 自动部署 |
